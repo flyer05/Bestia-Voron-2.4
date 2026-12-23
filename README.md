@@ -102,5 +102,26 @@ Tento repozitár obsahuje konfiguráciu a dokumentáciu pre vysoko modifikovanú
 * Makrá pre **SGP senzory** – automatická regulácia filtrácie pri detekcii výparov.
 * Dynamické RGB podsvietenie pre vizuálnu diagnostiku stavu tlačiarne.
 
+## 🎯 Cieľová vízia: Kam chcem Beštiu dostať
+
+Cieľom projektu **Beštia (Voron 2.4 350 mm)** je postaviť plne otvorenú, samo-zostavenú 3D tlačiareň bez kompromisov, ktorá kombinuje **surovú rýchlosť 48 V kinematiky**, **extrémny objemový prietok hotendu Phaetus Rapido X**, **bezodpadovú multimateriálovú tlač (StealthChanger)**, **špičkovú filtráciu vzduchu (Nevermore StealthMax)** a **aktívne vyhrievanú komoru** pre náročné technické materiály (ABS, ASA, PA12, PC).
+
+| Parameter | Beštia (Cieľový stav) | Bambu Lab H3C | Bambu Lab P2S |
+| :--- | :--- | :--- | :--- |
+| **Tlačový objem** | **350 × 350 × 350 mm** *(mierne upravený Y pri SC)* | 330 × 320 × 325 mm | 256 × 256 × 256 mm |
+| **Max. rýchlosť hlavy** | **1 300 – 1 500 mm/s** *(podľa ladenia)* | 1 400 mm/s | 600 mm/s |
+| **Max. zrýchlenie** | **25 000 – 45 000 mm/s²** *(48 V X/Y + CNC X-os)* | 25 000 mm/s² | 20 000 mm/s² |
+| **Max. prietok (hotend)** | **~65 mm³/s stabilne** *(špička ~103 mm³/s na Rapido X)* | 40 mm³/s | 40 mm³/s |
+| **Napájanie X/Y motorov** | **48 V** (BTT TMC5160T Pro) | 24 V / 48 V | 24 V |
+| **Výmena nástrojov** | **StealthChanger** *(až 6 nezávislých hláv)* | SwapTek™ *(9 nástrojov, ~6 s zmena)* | 1 hlava *(AMS prepínanie)* |
+| **Filtrácia a vzduch** | **Nevermore StealthMax** *(HEPA + 2 l aktívneho uhlia)* | Štandardná interná filtrácia | Základná filtrácia |
+| **Vyhrievanie komory** | **Aktívny ohrev komory** *(cieľ 65 °C+)* | Aktívna 65 °C | Pasívna |
+| **Firmvér a kontrola** | **Plne otvorený (Klipper)** + Zabbix telemetria | Uzavretý | Uzavretý |
+
+### 🗺️ Plánované vylepšenia (Roadmap)
+- [ ] **StealthChanger** – prechod na multi-toolhead systém (bezodpadová viacfarebná tlač a kombinácia rôznych trysiek/materiálov).
+- [ ] **Nevermore StealthMax** – recirkulácia, HEPA filtrácia a 2 l uhlia (monitorované senzormi SGP40/AHT20/BMP280).
+- [ ] **Aktívny ohrev komory** – riadený ohrev pre stabilnú tlač veľkých dielov z ABS/ASA/PA12 bez warpingu.
+
 ---
 *„Beštia nie je len tlačiareň, je to demonštrácia sily a precíznosti.“*
