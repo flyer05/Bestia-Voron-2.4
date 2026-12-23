@@ -91,6 +91,10 @@ Tento repozitár obsahuje konfiguráciu a dokumentáciu pre vysoko modifikovanú
 * **Senzor filamentu:** BTT Smart Filament Sensor
 * **Chladenie elektroniky:** 4x silné priemyselné ventilátory pre spodný deck
 
+### Filtrácia a Vzduchotechnika
+* **Filter:** Nevermore StealthMax (Smart edícia s dedikovaným RPi) – recirkulácia cez HEPA a 2 l aktívneho uhlia ✅
+* **Senzory prostredia:** SGP40 (VOC), AHT20 / BMP280 (teplota, vlhkosť, tlak) napojené na riadenie filtrácie
+
 ## 🎨 Vizuálny štýl a Osvetlenie
 * **Farebná schéma:** Červeno-čierna klasika (Red/Black Voron theme)
 * **Osvetlenie:** 2x 270mm WS2812B-RGB Light Bar (adresovateľné LED pásiky)
@@ -114,13 +118,13 @@ Cieľom projektu **Beštia (Voron 2.4 350 mm)** je postaviť plne otvorenú, sam
 | **Max. prietok (hotend)** | **~65 mm³/s stabilne** *(špička ~103 mm³/s na Rapido X)* | 40 mm³/s | 40 mm³/s |
 | **Napájanie X/Y motorov** | **48 V** (BTT TMC5160T Pro) | 24 V / 48 V | 24 V |
 | **Výmena nástrojov** | **StealthChanger** *(až 6 nezávislých hláv)* | SwapTek™ *(9 nástrojov, ~6 s zmena)* | 1 hlava *(AMS prepínanie)* |
-| **Filtrácia a vzduch** | **Nevermore StealthMax** *(HEPA + 2 l aktívneho uhlia)* | Štandardná interná filtrácia | Základná filtrácia |
+| **Filtrácia a vzduch** | **Nevermore StealthMax (Smart s RPi)** ✅ *(HEPA + 2 l aktívneho uhlia, autonómne riadenie)* | Štandardná interná filtrácia | Základná filtrácia |
 | **Vyhrievanie komory** | **Aktívny ohrev komory** *(cieľ 65 °C+)* | Aktívna 65 °C | Pasívna |
 | **Firmvér a kontrola** | **Plne otvorený (Klipper)** + Zabbix telemetria + AI + notifikácie cez Messenger| Uzavretý | Uzavretý |
 
 ### 🗺️ Plánované vylepšenia (Roadmap)
 - [ ] **StealthChanger** – prechod na multi-toolhead systém (bezodpadová viacfarebná tlač a kombinácia rôznych trysiek/materiálov).
-- [ ] **Nevermore StealthMax** – recirkulácia, HEPA filtrácia a 2 l uhlia (monitorované senzormi SGP40/AHT20/BMP280).
+- [x] **Nevermore StealthMax** – recirkulácia, HEPA filtrácia a 2 l uhlia (monitorované senzormi SGP40/AHT20/BMP280).
 - [ ] **Aktívny ohrev komory** – riadený ohrev pre stabilnú tlač veľkých dielov z ABS/ASA/PA12 bez warpingu.
 
 ---
