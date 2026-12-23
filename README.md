@@ -56,6 +56,29 @@ This repository documents my highly modified **Voron 2.4 R2** build, nicknamed *
 * Minimize gantry weight using the **Funsorr CNC beam** while maintaining rigidity with **Titanium backers**.
 * Implement full VOC monitoring and smart safety macros via the **SGP sensors**.
 
+## 🎯 Target Vision: Where I Want to Take Beštia
+
+The goal of the **Beštia (Voron 2.4 350 mm)** project is to build a fully open-source, self-sourced 3D printer without compromises—combining the **raw speed of 48V kinematics**, the **extreme volumetric flow of the Phaetus Rapido X hotend**, **waste-free multi-material printing (StealthChanger + MMU)**, **top-tier air filtration (Nevermore StealthMax)**, and an **actively heated chamber** for demanding engineering materials (ABS, ASA, PA12, PC).
+
+| Parameter | Beštia (Target State) | Bambu Lab H3C | Bambu Lab P2S |
+| :--- | :--- | :--- | :--- |
+| **Build Volume** | **350 × 350 × 350 mm** *(slightly reduced Y with SC)* | 330 × 320 × 325 mm | 256 × 256 × 256 mm |
+| **Max Toolhead Speed** | **1,300 – 1,500 mm/s** *(depending on tuning)* | 1,400 mm/s | 600 mm/s |
+| **Max Acceleration** | **25,000 – 45,000 mm/s²** *(48V X/Y + CNC X-beam)* | 25,000 mm/s² | 20,000 mm/s² |
+| **Max Flow (Hotend)** | **~65 mm³/s sustained** *(peak ~103 mm³/s on Rapido X)* | 40 mm³/s | 40 mm³/s |
+| **X/Y Motor Voltage** | **48V** (BTT TMC5160T Pro) | 24V / 48V | 24V |
+| **Toolchanging / MMU** | **StealthChanger** *(up to 6 toolheads)* + **BoxTurtle / MMU** *(Happy Hare)* | SwapTek™ *(9 toolheads)* + AMS 3H | 1 toolhead *(AMS switching)* |
+| **Filtration & Air** | **Nevermore StealthMax (Smart with RPi)** ✅ *(HEPA + 2 L carbon)* | Standard internal filtration | Basic filtration |
+| **Chamber Heating** | **Active chamber heater** *(target 65 °C+)* | Active 65 °C | Passive |
+| **Firmware & Control** | **Fully open-source (Klipper)** + Zabbix telemetry + AI + Messenger notifications | Closed | Closed |
+
+### 🗺️ Planned Upgrades (Roadmap)
+- [x] **Nevermore StealthMax (Smart with RPi)** – recirculation, HEPA filtration, and 2 L of activated carbon with dedicated RPi control based on SGP40/AHT20/BMP280 sensor data.
+- [ ] **StealthChanger** – transition to a multi-toolhead system (waste-free multi-color printing and mixing different nozzles/materials).
+- [ ] **BoxTurtle / MMU (Happy Hare)** – expansion with an open-source AMS alternative for even more colors and automatic *endless spool* support.
+- [ ] **Active Chamber Heater** – controlled heating for stable printing of large ABS/ASA/PA12 parts without warping.
+- [x] **AI + Messenger Notifications** – connecting telemetry and print monitoring to AI with automated alerts sent to Messenger.
+
 ---
 *Built for speed. Engineered for precision. Known as Beštia (Beast).*
 
@@ -108,10 +131,6 @@ Tento repozitár obsahuje konfiguráciu a dokumentáciu pre vysoko modifikovanú
 
 ## 🎯 Cieľová vízia: Kam chcem Beštiu dostať
 
-Cieľom projektu **Beštia (Voron 2.4 350 mm)** je postaviť plne otvorenú, samo-zostavenú 3D tlačiareň bez kompromisov, ktorá kombinuje **surovú rýchlosť 48 V kinematiky**, **extrémny objemový prietok hotendu Phaetus Rapido X**, **bezodpadovú multimateriálovú tlač (StealthChanger)**, **špičkovú filtráciu vzduchu (Nevermore StealthMax)** a **aktívne vyhrievanú komoru** pre náročné technické materiály (ABS, ASA, PA12, PC).
-
-## 🎯 Cieľová vízia: Kam chcem Beštiu dostať
-
 Cieľom projektu **Beštia (Voron 2.4 350 mm)** je postaviť plne otvorenú, samo-zostavenú 3D tlačiareň bez kompromisov, ktorá kombinuje **surovú rýchlosť 48 V kinematiky**, **extrémny objemový prietok hotendu Phaetus Rapido X**, **bezodpadovú multimateriálovú tlač (StealthChanger + MMU)**, **špičkovú filtráciu vzduchu (Nevermore StealthMax)** a **aktívne vyhrievanú komoru** pre náročné technické materiály (ABS, ASA, PA12, PC).
 
 | Parameter | Beštia (Cieľový stav) | Bambu Lab H3C | Bambu Lab P2S |
@@ -131,7 +150,7 @@ Cieľom projektu **Beštia (Voron 2.4 350 mm)** je postaviť plne otvorenú, sam
 - [ ] **StealthChanger** – prechod na multi-toolhead systém (bezodpadová viacfarebná tlač a kombinácia rôznych trysiek/materiálov).
 - [ ] **BoxTurtle / MMU (Happy Hare)** – rozšírenie o open-source AMS alternatívu pre ešte väčší počet farieb a automatický *endless spool*.
 - [ ] **Aktívny ohrev komory** – riadený ohrev pre stabilnú tlač veľkých dielov z ABS/ASA/PA12 bez warpingu.
-- [ ] **AI + notifikácie cez Messenger** – napojenie telemetrie a kontroly tlače na AI a automatické upozornenia do Messengera.
+- [x] **AI + notifikácie cez Messenger** – napojenie telemetrie a kontroly tlače na AI a automatické upozornenia do Messengera.
 
 ---
 *„Beštia nie je len tlačiareň, je to demonštrácia sily a precíznosti.“*
