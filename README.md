@@ -116,7 +116,7 @@ Cieľom projektu **Beštia (Voron 2.4 350 mm)** je postaviť plne otvorenú, sam
 | **Výmena nástrojov** | **StealthChanger** *(až 6 nezávislých hláv)* | SwapTek™ *(9 nástrojov, ~6 s zmena)* | 1 hlava *(AMS prepínanie)* |
 | **Filtrácia a vzduch** | **Nevermore StealthMax** *(HEPA + 2 l aktívneho uhlia)* | Štandardná interná filtrácia | Základná filtrácia |
 | **Vyhrievanie komory** | **Aktívny ohrev komory** *(cieľ 65 °C+)* | Aktívna 65 °C | Pasívna |
-| **Firmvér a kontrola** | **Plne otvorený (Klipper)** + Zabbix telemetria | Uzavretý | Uzavretý |
+| **Firmvér a kontrola** | **Plne otvorený (Klipper)** + Zabbix telemetria + AI + notifikácie cez Messenger| Uzavretý | Uzavretý |
 
 ### 🗺️ Plánované vylepšenia (Roadmap)
 - [ ] **StealthChanger** – prechod na multi-toolhead systém (bezodpadová viacfarebná tlač a kombinácia rôznych trysiek/materiálov).
